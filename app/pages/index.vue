@@ -21,7 +21,7 @@ const route= useRoute()
 
     </section>
   <div class = "content">
-    <img src = "/hawi_id.png" class="id">
+    <img src = "/img_that_doesnt_exist.png" class="id">
     <div class="content-text">
       <h3 class="name_bold">Hi, I am Hawi</h3>
        <p class="description">
